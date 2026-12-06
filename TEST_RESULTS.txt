@@ -1,0 +1,48 @@
+What The Fridge 0.4.0
+
+30 logic/gameplay checks passed using an explicit toy-fluid backend.
+Normal play does not substitute toy properties for R134a. Real-fluid and independent class-problem validation remain pending; CoolProp installation was unavailable here.
+Mac launcher syntax checked, but no native macOS host was available.
+
+
+test_better_airflow_cools_faster_without_more_capacity (test_gameplay.GameplayTests.test_better_airflow_cools_faster_without_more_capacity) ... ok
+test_blocking_vent_reduces_airflow_to_other_food (test_gameplay.GameplayTests.test_blocking_vent_reduces_airflow_to_other_food) ... ok
+test_capacity_limit_and_energy_accounting_with_zones (test_gameplay.GameplayTests.test_capacity_limit_and_energy_accounting_with_zones) ... ok
+test_fresh_retry_starts_with_original_food (test_gameplay.GameplayTests.test_fresh_retry_starts_with_original_food) ... ok
+test_moving_does_not_reset_clock_or_failure (test_gameplay.GameplayTests.test_moving_does_not_reset_clock_or_failure) ... ok
+test_placement_timeline_replays_same_thermal_result (test_gameplay.GameplayTests.test_placement_timeline_replays_same_thermal_result) ... ok
+test_scientific_format_and_parser (test_gameplay.GameplayTests.test_scientific_format_and_parser) ... ok
+test_cooked_deadline_can_fail_before_end (test_logic_mock.ModelTests.test_cooked_deadline_can_fail_before_end) ... ok
+test_diagram_has_three_distinct_references (test_logic_mock.ModelTests.test_diagram_has_three_distinct_references) ... ok
+test_every_component_and_whole_cycle_conserve_energy (test_logic_mock.ModelTests.test_every_component_and_whole_cycle_conserve_energy) ... ok
+test_food_energy_and_playback_independence (test_logic_mock.ModelTests.test_food_energy_and_playback_independence) ... ok
+test_heights_change_local_terms_not_cycle_potential (test_logic_mock.ModelTests.test_heights_change_local_terms_not_cycle_potential) ... ok
+test_independent_area_limits_and_velocity_warnings (test_logic_mock.ModelTests.test_independent_area_limits_and_velocity_warnings) ... ok
+test_invalid_inputs_return_messages (test_logic_mock.ModelTests.test_invalid_inputs_return_messages) ... ok
+test_liquid_and_excessive_superheat_rejected (test_logic_mock.ModelTests.test_liquid_and_excessive_superheat_rejected) ... ok
+test_reference_ideal_cycle (test_logic_mock.ModelTests.test_reference_ideal_cycle) ... ok
+test_reserve_passes_below_boundary_fails_above (test_logic_mock.ModelTests.test_reserve_passes_below_boundary_fails_above) ... ok
+test_seed_and_retry_cost_are_repeatable (test_logic_mock.ModelTests.test_seed_and_retry_cost_are_repeatable) ... ok
+test_valve_conserves_total_enthalpy_with_leak (test_logic_mock.ModelTests.test_valve_conserves_total_enthalpy_with_leak) ... ok
+test_all_adjacent_control_volumes_close (test_next_version.VersionTests.test_all_adjacent_control_volumes_close) ... ok
+test_animation_independent_of_frame_subdivision (test_next_version.VersionTests.test_animation_independent_of_frame_subdivision) ... ok
+test_default_scenarios_have_only_intended_heat_transfer (test_next_version.VersionTests.test_default_scenarios_have_only_intended_heat_transfer) ... ok
+test_device_replay_stays_in_device (test_next_version.VersionTests.test_device_replay_stays_in_device) ... ok
+test_nonadjacent_or_repeated_devices_rejected (test_next_version.VersionTests.test_nonadjacent_or_repeated_devices_rejected) ... ok
+test_paths_share_exact_connection_states (test_next_version.VersionTests.test_paths_share_exact_connection_states) ... ok
+test_pause_and_one_lap_do_not_change_physics (test_next_version.VersionTests.test_pause_and_one_lap_do_not_change_physics) ... ok
+test_schematic_paths_join_without_teleporting (test_next_version.VersionTests.test_schematic_paths_join_without_teleporting) ... ok
+test_two_plot_faces_share_thermodynamic_point (test_next_version.VersionTests.test_two_plot_faces_share_thermodynamic_point) ... ok
+test_velocity_profile_is_monotonic_and_handles_equal_ports (test_next_version.VersionTests.test_velocity_profile_is_monotonic_and_handles_equal_ports) ... ok
+test_wraparound_group_uses_correct_boundaries (test_next_version.VersionTests.test_wraparound_group_uses_correct_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 1.643s
+
+OK
+
+What The Fridge v4 UI passed: title/info/level menus, mission, 4 guided devices, global unlock, qualitative/numeric controls, 4 combined volumes, synchronized parcel, food hover, round pause/title freeze, review/retry, restaurant.
+
+Small-window check passed at 1280x800; guided navigation, numeric/qualitative edits and reset verified.
+
+Gold parcel visibly positioned on both plots; drawing extents match the shared thermodynamic coordinates.

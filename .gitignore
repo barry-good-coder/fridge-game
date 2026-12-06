@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+.venv-mac/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+build/
+dist/
+output/
+tmp/
+*.spec
+*.app
+*.zip
+

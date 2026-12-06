@@ -1,0 +1,49 @@
+In order to make a high quality game with story, refrigerant animations, and physics-informed design that updates in real time, I have opted to use ChatGPT for this project. Utilizing A.I. for this project also allowed me to focus on the physics and the relevance to the primary content of the course as opposed to writing code. Below is a breakdown of what I did and what ChatGPT did for this project:
+
+My Work:
+
+1. ideation of gameplay flow and verification of thermodynamics details
+2. decision of all visual choices that update in real-time based on player input (color, size, velocity of particles, introduction of thermodynamic devices, etc...)
+3. design of refrigerant loops and close-up device views that matched the visual style of problems we encounter in the course
+4. all qualitative information relating to the refrigeration cycle presented in informational introductions to users for each device, in close-up views for each device, and in P-v and T-s diagrams
+5. the ideation of the overall project and all judgment-related decisions including information presented, pacing, story, aesthetic, and visual design
+6. this “Acknowledgements on A.I. Statement”
+
+ChatGPT:
+
+1. writing code to execute changes I explicitly requested
+
+ChatGPT was used to enable focus on the content of the course. I take full responsibility for all information and all visual choices presented in the entirety of my project.
+
+For transparency, all conversations with ChatGPT that are relevant to this project are available below:
+
+Relevant ChatGPT and Codex Conversation Record:
+
+1. “Explain Print Lines”
+   Foundational thermodynamics questions about steady-flow devices, enthalpy,
+   phase change, and when property approximations are appropriate. This
+   conversation supported review of the instructional thermodynamics content.
+
+2. “fridge game”
+   Initial game concept and development, including the R-134a cycle model,
+   component control volumes, food-cooling mechanics, thermodynamic diagrams,
+   interface planning, testing, and the handoff to local Mac development.
+
+3. “Launch What The Fridge on Mac”
+   Local Mac setup and launch work, dependency and R-134a validation, interface
+   simplification, graph and refrigerator-screen revisions, and planning for
+   the progressive onboarding sequence.
+
+4. “Add onboarding game mode”
+   Implementation and iterative refinement of the progressive gameplay rounds,
+   device-placement mechanic, first-law Proof page, interactive refrigerator
+   view, visual design, accessibility improvements, Mac packaging, and app icon.
+
+5. “Generate refrigerator image”
+   Image generation and review for refrigerator and component graphics,
+   refrigeration-loop imagery, phase and particle conventions, and supporting
+   presentation assets, all created in response to explicit visual direction.
+
+Conversation titles are reproduced exactly as they appeared in the chat
+history. Full transcripts remain in the project chat history; private account
+identifiers are not embedded in the distributed game.
